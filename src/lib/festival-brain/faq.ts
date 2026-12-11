@@ -66,7 +66,7 @@ export const FAQ: Record<FaqKey, FaqEntry> = {
     ],
     fact: 'The festival runs 11, 12 and 13 December 2026 (Friday to Sunday).',
     answer:
-      'The festival runs 11, 12 and 13 December 2026, Friday to Sunday. Doors open 10:00 each day. Gates close 22:00 Friday and Saturday, 20:00 Sunday.',
+      'The festival runs 11, 12 and 13 December 2026, Friday to Sunday. Friday and Saturday run 15:00 to 22:00. Sunday runs 11:00 to 23:00.',
   },
   venue: {
     key: 'venue',
@@ -187,9 +187,9 @@ export const FAQ: Record<FaqKey, FaqEntry> = {
       /\bstart time\b/i,
     ],
     fact:
-      'Gates open 10:00 each day. Friday and Saturday close 22:00. Sunday closes 20:00.',
+      'Friday and Saturday: 15:00 to 22:00. Sunday: 11:00 to 23:00.',
     answer:
-      'Gates open 10:00 every day. Friday and Saturday run to 22:00, Sunday to 20:00.',
+      'Friday and Saturday the gates open 15:00 and close 22:00. Sunday the gates open 11:00 and close 23:00.',
   },
   electricity: {
     key: 'electricity',
